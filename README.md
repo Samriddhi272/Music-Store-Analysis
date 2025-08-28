@@ -20,6 +20,6 @@ It is designed as a practice/portfolio project for learning SQL and analytical t
 
 ## 🚀 How to Use
 1. Clone this repository:
-   ```bash
-  git clone https://github.com/samriddhi272/Music-Store-Analysis.git
+    git clone https://github.com/samriddhi272/Music-Store-Analysis.git ```bash
+
 
