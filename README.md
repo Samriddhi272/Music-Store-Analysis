@@ -6,6 +6,7 @@ The analysis explores customer behavior, sales performance, and music genre tren
 ## 📌 About
 The project demonstrates how SQL can be used for **data analysis** on relational databases.  
 It is designed as a practice/portfolio project for learning SQL and analytical thinking.
+---
 
 ## 📊 Key Queries & Insights
 - Top customers based on total spending  
@@ -13,13 +14,15 @@ It is designed as a practice/portfolio project for learning SQL and analytical t
 - Revenue analysis by country  
 - Best-selling artists and albums  
 - Customer distribution by location  
+---
 
 ## 🛠️ Tech Stack
 - **SQL** (PostgreSQL / MySQL compatible)  
 - Sample Music Store dataset  
+---
 
 ## 🚀 How to Use
 1. Clone this repository:
-    git clone https://github.com/samriddhi272/Music-Store-Analysis.git ```bash
+    git clone https://github.com/samriddhi272/Music-Store-Analysis.git 
 
 
